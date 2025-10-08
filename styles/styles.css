@@ -1,0 +1,417 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  width: 100%;
+  background-color: hsl(217, 28%, 15%);
+  font-family: "Raleway", sans-serif;
+  color: hsl(0, 0%, 100%);
+  background-image: url(../images/bg-curvy-desktop.svg);
+  background-repeat: no-repeat;
+  background-position: bottom;
+  background-size: contain;
+  padding-bottom: 150px;
+}
+header .nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem 4rem;
+}
+header .nav-links ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+header .nav-links ul li {
+  list-style-type: none;
+}
+header .nav-links ul li:not(:last-child) {
+  margin-right: 3rem;
+}
+header .nav-links ul li a {
+  text-decoration: none;
+  color: hsl(0, 0%, 100%);
+  font-size: 14px;
+}
+header .nav-links ul li a:active {
+  text-decoration: underline;
+}
+header .intro {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+header .intro img {
+  width: 50%;
+}
+header .intro h1, header .intro p {
+  width: 50%;
+  text-align: center;
+}
+header .intro h1 {
+  font-weight: 700;
+  margin-top: 3rem;
+  line-height: 2.5rem;
+}
+header .intro p {
+  width: 40%;
+  line-height: 1.5rem;
+  letter-spacing: 0.7px;
+  font-weight: 400;
+  margin-top: 1rem;
+  font-size: 14px;
+}
+header .intro .cta button {
+  display: inline-block;
+  width: 200px;
+  border-radius: 50px;
+  padding: 0.7rem 1rem;
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(198, 60%, 50%);
+  border: none;
+  margin-top: 1rem;
+}
+header .intro .cta button:hover {
+  cursor: pointer;
+}
+header .intro .cta button:active {
+  background-color: hsl(176, 68%, 64%);
+  cursor: pointer;
+}
+
+main {
+  width: 100%;
+  background-color: hsl(218, 28%, 13%);
+  color: hsl(0, 0%, 100%);
+  font-family: "Open sans", sans-serif;
+}
+main #descri {
+  width: 70%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  margin: 0 auto;
+  position: relative;
+  left: 30px;
+}
+main #descri .box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 80%;
+}
+main #descri .box img {
+  margin-top: 100px;
+}
+main #descri .box h3, main #descri .box p {
+  text-align: center;
+}
+main #descri .box h3 {
+  margin-top: 2rem;
+  font-weight: 700;
+}
+main #descri .box p {
+  margin-top: 0.5rem;
+  font-weight: 400;
+  font-size: 14px;
+}
+
+#productive {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 0 20px;
+  margin-top: 10rem;
+}
+#productive img.illustration {
+  width: 50%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+#productive .text {
+  width: 40%;
+}
+#productive .text h1 {
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+#productive .text p {
+  margin-bottom: 1rem;
+  font-size: 14px;
+  font-weight: 400;
+}
+#productive .text p.link a {
+  text-decoration: none;
+  color: hsl(176, 68%, 64%);
+  border-bottom: 1px solid hsl(176, 68%, 64%);
+  padding-bottom: 5px;
+}
+#productive .text p.link a:active {
+  color: hsl(0, 0%, 100%);
+  border-bottom: 1px solid hsl(0, 0%, 100%);
+}
+#productive .text p.link img {
+  position: relative;
+  top: 3.5px;
+  left: 2px;
+}
+
+#testimonials {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin-top: 10em;
+}
+#testimonials .box {
+  width: 28%;
+  background-color: hsl(219, 30%, 18%);
+  padding: 2em 1.5em;
+}
+#testimonials .box p.intro {
+  font-size: 14px;
+  margin-bottom: 2rem;
+}
+#testimonials .box .profile img {
+  width: 10%;
+  float: left;
+  border-radius: 50%;
+  margin-right: 15px;
+}
+#testimonials .box .profile .wrapp {
+  position: relative;
+  bottom: 2px;
+}
+#testimonials .box .profile .wrapp h4 {
+  font-size: 14px;
+  font-weight: 700;
+}
+#testimonials .box .profile .wrapp p {
+  font-size: 12px;
+  font-weight: 400;
+}
+
+#submail {
+  width: 100%;
+  margin-top: 9rem;
+  position: relative;
+  top: 110px;
+}
+#submail div {
+  width: 60%;
+  background-color: hsl(217, 28%, 15%);
+  margin: 0 auto;
+  padding: 2rem 4rem;
+}
+#submail div h2, #submail div p {
+  text-align: center;
+}
+#submail div h2 {
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+#submail div p {
+  font-weight: 400;
+  font-size: 14px;
+  margin-bottom: 2rem;
+}
+#submail div form input {
+  width: 70%;
+  border-radius: 50px;
+  padding: 1rem 25px;
+  margin-right: 15px;
+}
+#submail div form button {
+  border-radius: 50px;
+  padding: 1rem 25px;
+  background-color: hsl(198, 60%, 50%);
+  color: hsl(0, 0%, 100%);
+  border: none;
+}
+#submail div form button:hover {
+  cursor: pointer;
+}
+#submail div form button:active {
+  background-color: hsl(176, 68%, 64%);
+  cursor: pointer;
+}
+
+footer {
+  width: 100%;
+  background-color: hsl(216, 53%, 9%);
+  color: hsl(0, 0%, 100%);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  font-family: "Open sans", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  padding-top: 200px;
+  padding-bottom: 100px;
+}
+footer .logo-adress {
+  width: 20%;
+}
+footer .logo-adress img.logo {
+  width: 50%;
+  margin-bottom: 0.5rem;
+}
+footer .logo-adress .float img {
+  float: left;
+  margin-right: 15px;
+}
+footer .logo-adress .float p {
+  font-size: 14px;
+}
+footer .contact {
+  width: 20%;
+}
+footer .contact img {
+  float: left;
+  margin-right: 15px;
+}
+footer .contact p {
+  margin-bottom: 15px;
+}
+footer .links ul {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+footer .links ul li {
+  list-style-type: none;
+}
+footer .links ul li:not(:last-child) {
+  margin-bottom: 0.7rem;
+}
+footer .links ul li a {
+  text-decoration: none;
+  color: hsl(0, 0%, 100%);
+}
+footer .links ul li a:hover {
+  font-weight: 700;
+}
+footer .links ul li a:active {
+  font-weight: 700;
+}
+
+@media screen and (max-width: 500px) {
+  header {
+    width: 100%;
+  }
+  header .nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 2rem;
+  }
+  header .nav-links img {
+    width: 30%;
+  }
+  header .nav-links ul li:not(:last-child) {
+    margin-right: 2.5rem;
+  }
+  header .intro {
+    width: 100%;
+  }
+  header .intro img {
+    max-width: 90%;
+  }
+  header .intro h1 {
+    width: 90%;
+  }
+  header .intro p {
+    width: 70%;
+  }
+  main {
+    width: 100%;
+  }
+  main #descri {
+    width: 100%;
+    position: static;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  main #productive {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+  }
+  main #productive img.illustration {
+    width: 70%;
+    margin-bottom: 1rem;
+  }
+  main #productive .text {
+    width: 100%;
+  }
+  main #productive .text h1 {
+    text-align: center;
+    width: 100%;
+    margin: 0 auto;
+  }
+  main #productive .text p {
+    width: 90%;
+    margin: 1rem auto;
+  }
+  main #testimonials {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+  }
+  main #testimonials .box {
+    width: 80%;
+  }
+  main #submail {
+    width: 100%;
+  }
+  main #submail div {
+    width: 70%;
+    padding: 2rem 2rem;
+    border-radius: 25px;
+  }
+  main #submail div form input {
+    display: block;
+    margin: 1rem auto;
+    width: 100%;
+  }
+  main #submail div form button {
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+  }
+  footer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+  }
+  footer .logo-adress {
+    width: 80%;
+  }
+  footer .contact {
+    width: 80%;
+  }
+  footer .links {
+    width: 80%;
+  }
+}/*# sourceMappingURL=styles.css.map */

@@ -1,0 +1,47 @@
+@use "variables" as *;
+
+main {
+    width: 100%;
+    background-color: $mainBg;
+    color: $fontColor;
+    font-family: 'Open sans', sans-serif;
+    
+    
+
+    #descri {
+        width: 70%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        margin: 0 auto;
+        position: relative;
+        left: 30px;
+
+        .box {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 80%;
+
+            img {
+                margin-top: 100px;
+            }
+
+            h3, p {
+                text-align: center;
+            }
+
+            h3 {
+                margin-top: 2rem;
+                font-weight: 700;
+            }
+
+            p {
+                margin-top: 0.5rem;
+                font-weight: 400;
+                font-size: 14px;
+            }
+        }
+    }
+}

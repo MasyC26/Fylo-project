@@ -1,0 +1,148 @@
+@use "variables" as *;
+
+#productive {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    padding: 0 20px;
+
+    margin-top: 10rem;
+
+    img.illustration {
+        width: 50%;
+        object-fit: contain;
+    }
+
+    .text {
+        width: 40%;
+
+        h1 {
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+        }
+        p {
+            margin-bottom: 1rem;
+            font-size: 14px;
+            font-weight: 400;
+        }
+
+        p.link {
+            a {
+                text-decoration: none;
+                color: $linkColor;
+                border-bottom: 1px solid $linkColor;
+                padding-bottom: 5px;
+
+                &:active {
+                    color: $fontColor;
+                    border-bottom: 1px solid $fontColor;
+                }
+            }
+
+            img {
+                position: relative;
+                top: 3.5px;
+                left: 2px;
+            }
+        }
+    }
+}
+
+
+
+#testimonials {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 10em;
+
+    .box {
+        width: 28%;
+        background-color: $testimoBg;
+        padding: 2em 1.5em;
+        p.intro {
+            font-size: 14px;
+            margin-bottom: 2rem;
+        }
+
+        .profile {
+            img {
+            width: 10%;
+            float: left;
+            border-radius: 50%;
+            margin-right: 15px;
+            }
+            
+            .wrapp {
+                position: relative;
+                bottom: 2px;
+
+                h4 {
+                    font-size: 14px;
+                    font-weight: 700;
+                }
+
+                p {
+                    font-size: 12px;
+                    font-weight: 400;
+                }
+            }
+        }
+    }
+}
+
+#submail {
+    width: 100%;
+    margin-top: 9rem;
+    position: relative;
+    top: 110px;
+    
+    div {
+        width: 60%;
+        background-color: $headerBg;
+        margin: 0 auto;
+        padding: 2rem 4rem;
+
+        h2, p {
+            text-align: center;
+        }
+
+        h2 {
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            font-weight: 400;
+            font-size: 14px;
+            margin-bottom: 2rem;
+        }
+
+        form input {
+            width : 70%;
+            border-radius: 50px;
+            padding: 1rem 25px;
+            margin-right: 15px;
+        }
+
+        form button {
+            border-radius: 50px;
+            padding: 1rem 25px;
+            background-color: $btnColor;
+            color: $fontColor;
+            border: none;
+
+            &:hover {
+                cursor: pointer;
+            }
+
+            &:active {
+                background-color: $linkColor;
+                cursor: pointer;
+            }
+        }
+    }
+}

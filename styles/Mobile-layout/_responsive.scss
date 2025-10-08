@@ -1,0 +1,146 @@
+@use "../variables" as *;
+
+@media screen and (max-width: 500px) {
+
+    header {
+        width: 100%;
+        
+        .nav-links {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 2rem 2rem;
+            
+            img {
+                width: 30%;
+            }
+
+            ul li {
+                &:not(:last-child) {
+                    margin-right: 2.5rem;
+                }
+
+            }
+        }
+
+        .intro {
+            width: 100%;
+
+            img {
+                max-width: 90%;
+            }
+
+            h1 {
+                width: 90%
+            }
+
+            p {
+                width: 70%;
+                
+            }
+        }
+
+        
+    }
+
+
+    main {
+        width: 100%;
+
+        #descri {
+            width: 100%;
+            position: static;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #productive {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
+
+            img.illustration {
+                width: 70%;
+                margin-bottom: 1rem;
+            }
+
+            .text {
+                width: 100%;
+
+                h1 {
+                    text-align: center;
+                    width: 100%;
+                    margin: 0 auto;
+                }
+
+                p {
+                    width: 90%;
+                    margin: 1rem auto;
+                }
+            }
+        }
+
+        #testimonials {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+
+            .box {
+                width: 80%;
+            }
+        }
+
+        #submail {
+            width: 100%;
+            div {
+                width: 70%;
+                padding: 2rem 2rem;
+                border-radius: 25px;
+
+                form input {
+                    display: block;
+                    margin: 1rem auto;
+                    width: 100%
+                }
+
+                form button {
+                    display: block;
+                    margin: 0 auto;
+                    width: 100%;
+                }
+            }
+        }
+    }
+
+    footer {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 4rem;
+        
+        
+
+        .logo-adress {
+            width: 80%;
+        }
+
+        .contact {
+            width: 80%
+        }
+
+        .links {
+            width: 80%;
+        }
+    }
+
+}
