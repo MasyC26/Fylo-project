@@ -305,7 +305,7 @@ footer .links ul li a:active {
   font-weight: 700;
 }
 
-@media screen and (max-width: 500px) {
+@media screen and (max-width: 850px) {
   header {
     width: 100%;
   }
@@ -319,7 +319,7 @@ footer .links ul li a:active {
     width: 30%;
   }
   header .nav-links ul li:not(:last-child) {
-    margin-right: 2.5rem;
+    margin-right: 2rem;
   }
   header .intro {
     width: 100%;
@@ -413,5 +413,10 @@ footer .links ul li a:active {
   }
   footer .links {
     width: 80%;
+  }
+}
+@media screen and (max-width: 500px) {
+  header .nav-links ul li:not(:last-child) {
+    margin-right: 1rem;
   }
 }/*# sourceMappingURL=styles.css.map */

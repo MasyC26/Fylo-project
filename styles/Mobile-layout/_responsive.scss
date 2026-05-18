@@ -1,6 +1,10 @@
 @use "../variables" as *;
 
-@media screen and (max-width: 500px) {
+
+
+
+
+@media screen and (max-width: 850px) {
 
     header {
         width: 100%;
@@ -17,7 +21,7 @@
 
             ul li {
                 &:not(:last-child) {
-                    margin-right: 2.5rem;
+                    margin-right: 2rem;
                 }
 
             }
@@ -143,4 +147,18 @@
         }
     }
 
+}
+
+@media screen and (max-width: 500px) {
+header {
+    .nav-links {
+        ul {
+            li {
+                &:not(:last-child) {
+                    margin-right: 1rem;
+                }
+            }
+        }
+    }
+}
 }
